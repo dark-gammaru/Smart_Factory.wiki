@@ -1,1 +1,1 @@
-쿠쿠루삥뽕
+[Wiki 홈으로](https://github.com/dark-gammaru/Smart_Factory/wiki)
