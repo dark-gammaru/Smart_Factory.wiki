@@ -16,3 +16,7 @@ Collision Object Reduction Percentage : 50.0 -> 실제 크기보다 작은 콜�
 **Sleep Min Max : X, Y = -100** -> 정지 판정 움직임 임계값. 음수일 경우 모두 같음.
 
 **Removal Duaration : 2.0, 3.0** -> 완전 정지 후 2~3초 뒤 사라짐, 약 5초정도 소요
+
+
+만들어진 GeometryCollection으로 Blueprint생성, BP_~~~~GC
+CollisionPresets를 ChaosWreck로 변경
